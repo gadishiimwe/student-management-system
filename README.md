@@ -1,38 +1,54 @@
 # Student Management System
 
-A PHP and MySQL web application for managing student records and school notices. The project includes separate administration and student areas, along with the SQL schema and bundled frontend assets.
+A web-based student and academic administration system built to bring everyday school record management into one place. The application provides separate experiences for administrators and students, with tools for maintaining student information, sharing academic notices, and following up on homework.
 
-## Technologies
+## Project Overview
 
-- PHP with PDO and the PDO MySQL extension
-- MySQL
-- HTML, CSS, and JavaScript
+The system is designed around two main user areas:
 
-## Features
+- **Administration:** Manage student records, classes, homework, notices, and reporting.
+- **Student portal:** Access assigned homework and school notices, submit homework, and manage personal account information.
 
-- Manage students and classes from the administration area
-- Create and manage homework, notices, and public notices
-- Let students view homework and notices and submit homework
-- Search records and generate date-based reports
-- Student and administrator profile and password-management pages
+It aims to make common academic administration tasks easier to organize and access through a centralized web application.
 
-## Requirements
+## Key Features
 
-- Apache with PHP
-- MySQL
-- PHP PDO and PDO MySQL extensions
+- Student and class record management
+- Homework creation, publishing, and student submissions
+- Public and student-facing notices
+- Searchable student and academic records
+- Date-based reports
+- Separate administrator and student account areas
+- Profile and password management
 
-XAMPP, WAMP, or an equivalent local PHP/MySQL stack can provide these services.
+## Technology Stack
 
-## Installation
+- **Backend:** PHP
+- **Database:** MySQL
+- **Database access:** PDO / PDO MySQL
+- **Frontend:** HTML, CSS, JavaScript
 
-1. Copy the `studentms/` directory into your web server's document root.
-2. Create a MySQL database named `studentmsdb`.
-3. Import [`SQL File/studentmsdb.sql`](SQL%20File/studentmsdb.sql) into that database.
-4. Configure the database host, username, password, and database name in:
-   - `studentms/includes/dbconnection.php`
-   - `studentms/admin/includes/dbconnection.php`
-   - `studentms/user/includes/dbconnection.php`
-5. Open `http://localhost/studentms/` in a browser.
+## Main Areas
 
-Use local development credentials in the configuration files. Do not commit production database credentials or real user data.
+| Area | Purpose |
+|---|---|
+| Administration | Manage students, classes, homework, notices, and reports |
+| Student portal | View homework and notices and submit assigned work |
+| Public pages | Present general information and public notices |
+| Database | Store student, class, homework, notice, and account records |
+
+## Project Purpose
+
+This project explores how software can support school operations by reducing scattered record-keeping and giving administrators and students a shared digital space for academic information.
+
+## Developer
+
+**Designed and developed by Gad Ishimwe** — Full-Stack Developer and Digital Product Builder based in Kigali, Rwanda.
+
+- **GitHub:** [@gadishiimwe](https://github.com/gadishiimwe)
+- **Portfolio:** [gadishimwe.vercel.app](https://gadishimwe.vercel.app)
+- **LinkedIn:** [Gad Ishimwe](https://www.linkedin.com/in/gad-ishimwe/)
+
+---
+
+*Built with PHP and MySQL as a practical student and school administration project.*
