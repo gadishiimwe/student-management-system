@@ -40,15 +40,12 @@ It aims to make common academic administration tasks easier to organize and acce
 ## Project Purpose
 
 This project explores how software can support school operations by reducing scattered record-keeping and giving administrators and students a shared digital space for academic information.
+---
 
 ## Developer
 
-**Designed and developed by Gad Ishimwe** — Full-Stack Developer and Digital Product Builder based in Kigali, Rwanda.
+**Gad Ishimwe** — Full-Stack Developer and Digital Product Builder based in Kigali, Rwanda.
 
 - **GitHub:** [@gadishiimwe](https://github.com/gadishiimwe)
 - **Portfolio:** [gadishimwe.vercel.app](https://gadishimwe.vercel.app)
 - **LinkedIn:** [Gad Ishimwe](https://www.linkedin.com/in/gad-ishimwe/)
-
----
-
-*Built with PHP and MySQL as a practical student and school administration project.*
