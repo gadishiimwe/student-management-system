@@ -1,23 +1,38 @@
-# Student Management System (PHP)
+# Student Management System
 
-This repository contains a packaged PHP student management system project. The source archive is provided as a ZIP file in the repository.
+A PHP and MySQL web application for managing student records and school notices. The project includes separate administration and student areas, along with the SQL schema and bundled frontend assets.
 
-## Repository Contents
+## Technologies
 
-The repository currently provides the project as a ZIP archive. Download the archive from the repository, extract it locally, and review any included project documentation before configuring or running the application.
+- PHP with PDO and the PDO MySQL extension
+- MySQL
+- HTML, CSS, and JavaScript
 
-## Getting Started
+## Features
 
-1. Open the repository's file list and download the ZIP archive.\n2. Extract it on your computer.\n3. Follow the setup instructions included with the extracted source.\n4. Configure the required local database or environment settings before running it.
+- Manage students and classes from the administration area
+- Create and manage homework, notices, and public notices
+- Let students view homework and notices and submit homework
+- Search records and generate date-based reports
+- Student and administrator profile and password-management pages
 
-## Developer
+## Requirements
 
-Developed by **Gad Ishimwe**, Full-Stack Developer based in Rwanda.
+- Apache with PHP
+- MySQL
+- PHP PDO and PDO MySQL extensions
 
-- **Portfolio:** https://gadishimwe.vercel.app
-- **GitHub:** https://github.com/gadishiimwe
-- **LinkedIn:** https://www.linkedin.com/in/gad-ishimwe/
+XAMPP, WAMP, or an equivalent local PHP/MySQL stack can provide these services.
 
----
+## Installation
 
-Project development and repository maintenance by **Gad Ishimwe**.
+1. Copy the `studentms/` directory into your web server's document root.
+2. Create a MySQL database named `studentmsdb`.
+3. Import [`SQL File/studentmsdb.sql`](SQL%20File/studentmsdb.sql) into that database.
+4. Configure the database host, username, password, and database name in:
+   - `studentms/includes/dbconnection.php`
+   - `studentms/admin/includes/dbconnection.php`
+   - `studentms/user/includes/dbconnection.php`
+5. Open `http://localhost/studentms/` in a browser.
+
+Use local development credentials in the configuration files. Do not commit production database credentials or real user data.

@@ -1,0 +1,18 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.local.php
+
+# Generated files and caches
+*.log
+*.tmp
+*.cache
+.sass-cache/
+Thumbs.db
+.DS_Store
+
+# Local tooling
+/node_modules/
+/.idea/
+/.vscode/
